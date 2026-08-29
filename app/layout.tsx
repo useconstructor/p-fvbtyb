@@ -1,19 +1,17 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: "App",
-  description: "Built by Constructor",
+  title: 'Project 1788027284110',
+  description: 'A clean, minimalist single-page website with essential sections for a modern digital presence.',
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
-      <body>{children}</body>
+    <html lang="en">
+      <body className="min-h-screen bg-white text-gray-900" style={{ backgroundColor: '#FAFAFA' }}>
+        {children}
+      </body>
     </html>
   );
 }

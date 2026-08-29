@@ -1,0 +1,18 @@
+
+
+=== GIT STATUS ===
+ M app/globals.css
+ M app/layout.tsx
+ M app/page.tsx
+ M package-lock.json
+ M tsconfig.json
+?? .build-instructions.md
+?? CLAUDE_DEBUG.log
+
+=== FILES IN APP ===
+total 20
+drwxr-xr-x 1 builder builder   160 Aug 29 18:16 .
+drwxr-xr-x 1 builder builder   400 Aug 29 18:16 ..
+-rw-r--r-- 1 builder builder   222 Aug 29 18:15 globals.css
+-rw-r--r-- 1 builder builder   516 Aug 29 18:16 layout.tsx
+-rw-r--r-- 1 builder builder 18636 Aug 29 18:15 page.tsx
